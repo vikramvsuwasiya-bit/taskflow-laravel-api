@@ -1,0 +1,1 @@
+<?php return ['paths'=>['api/*'],'allowed_methods'=>['*'],'allowed_origins'=>explode(',',env('FRONTEND_URL','http://localhost:5173')),'allowed_headers'=>['*'],'supports_credentials'=>false];
